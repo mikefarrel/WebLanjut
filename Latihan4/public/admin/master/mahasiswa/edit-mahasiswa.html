@@ -1,0 +1,53 @@
+<div class="modal-header">
+  <h4 class="modal-title">Edit Data Mahasiswa</h4>
+  <button type="button" class="close" data-dismiss="modal">
+    <span>&times;</span>
+  </button>
+</div>
+
+<form id="formEditMahasiswa">
+  <div class="modal-body">
+    <div class="form-group">
+      <label>NIM</label>
+      <input type="text" id="edit_nim" name="nim" class="form-control" readonly />
+    </div>
+
+    <div class="form-group">
+      <label>Nama</label>
+      <input type="text" id="edit_nama" name="nama" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+      <label>Angkatan</label>
+      <input type="number" id="edit_angkatan" name="angkatan" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+      <label>Jurusan</label>
+      <select id="edit_jurusan" name="jurusan" class="form-control" required>
+        <option value="">-- Pilih Jurusan --</option>
+        <option value="TI">TI</option>
+        <option value="SI">SI</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Jenis Kelamin</label><br />
+
+      <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" id="edit_jkL" name="edit_jk" value="L" required />
+        <label class="form-check-label" for="edit_jkL">Laki-laki</label>
+      </div>
+
+      <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" id="edit_jkP" name="edit_jk" value="P" required />
+        <label class="form-check-label" for="edit_jkP">Perempuan</label>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-footer">
+    <button type="button" class="btn btn-secondary" data-dismiss="modal">Tutup</button>
+    <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+  </div>
+</form>

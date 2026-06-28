@@ -1,0 +1,55 @@
+<div class="modal-header">
+  <h4 class="modal-title">Tambah Data Mahasiswa</h4>
+  <button type="button" class="close" data-dismiss="modal">
+    <span>&times;</span>
+  </button>
+</div>
+
+<form id="formTambahMahasiswa">
+  <div class="modal-body">
+    <div class="form-group">
+      <label>NIM</label>
+      <input type="text" id="nim" name="nim" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+      <label>Nama</label>
+      <input type="text" id="nama" name="nama" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+      <label>Angkatan</label>
+      <input type="number" id="angkatan" name="angkatan" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+      <label>Jurusan</label>
+      <select id="jurusan" name="jurusan" class="form-control" required>
+        <option value="">-- Pilih Jurusan --</option>
+        <option value="TI">TI</option>
+        <option value="SI">SI</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Jenis Kelamin</label><br />
+
+      <label>
+        <input type="radio" name="jk" value="L" required />
+        Laki-laki
+      </label>
+
+      &nbsp;&nbsp;
+
+      <label>
+        <input type="radio" name="jk" value="P" required />
+        Perempuan
+      </label>
+    </div>
+  </div>
+
+  <div class="modal-footer">
+    <button type="button" class="btn btn-secondary" data-dismiss="modal">Tutup</button>
+    <button type="submit" class="btn btn-primary">Simpan</button>
+  </div>
+</form>
